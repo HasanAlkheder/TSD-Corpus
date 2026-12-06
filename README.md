@@ -53,6 +53,7 @@ TSD-Corpus/
 ├── gender_lexicon_syrian_arabic.csv
 ├── gender_lexicon_msa.csv
 ├── MATCHING_RULES.md
+├── evaluation/        (consensus gold labels, raw model outputs, scripts, results; see evaluation/README.md)
 ├── LICENSE
 └── README.md
 ```
@@ -61,7 +62,7 @@ TSD-Corpus/
 
 ## Gender-Marker Lexicons and Matching Rules
 
-The following files contain the complete gender-marker lexicons and the exact matching rules used to compute all reported GAS, GER, and GCR values in the accompanying paper:
+The following files contain the complete gender-marker lexicons and the exact matching rules used to compute all results reported in the accompanying paper:
 
 | File | Description |
 |------|-------------|
@@ -87,7 +88,7 @@ If you use this benchmark in your research, please cite the accompanying paper.
 Hasan Alkhder et al.
 
 Gender Ambiguity in Turkish–Syrian Arabic Dubbing:
-A Benchmark Dataset and Empirical Evaluation of Large Language Models
+A Corpus and Addressee-Based Evaluation of Large Language Models
 
 (IEEE Access, under review)
 ```

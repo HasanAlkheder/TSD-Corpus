@@ -1,18 +1,21 @@
-# Matching rules (used for all reported GAS / GER / GCR values)
+# Matching rules (used for ALL reported results, both tracks)
 
-Detected label per target sentence: Female, Male, or None (no marker).
+Detected label per output: Female, Male, or None (no marker).
 
-## Syrian Arabic (SYR) -- 44 forms (25 F, 19 M)
-1. Split the sentence on whitespace.
+1. Split the output on whitespace.
 2. Strip surrounding punctuation from each token (ASCII punctuation plus ؟ ، ؛).
-3. Compare each token to the lexicon by exact string match (diacritics retained).
+3. Compare each token to the lexicon of the track (44 Syrian forms: 25 F, 19 M; 16 MSA forms: 8 F, 8 M) by exact string match (diacritics retained).
 4. The first matching token determines the gender. No match -> None.
-No clitic-stripping or morphological normalization.
-
-## Modern Standard Arabic (MSA) -- 16 forms (8 F, 8 M)
-1. Check whether each lexicon form occurs in the sentence (substring match, diacritics retained).
-2. Only feminine forms found -> Female; only masculine forms found -> Male.
-3. Forms of both genders found, or none -> None.
+No clitic stripping, no morphological normalisation, no substring matching. Outputs with markers of both genders are resolved by the first match
+(the paper reports that last-match and "mixed = unresolved" change the results by at most 1.5 points).
 
 ## Metrics
-None cases enter neither the GAS nor the GER numerator; both stay normalized by the full evaluation size N, so undetected = 1 - (GAS + GER).
+- Coverage: share of outputs with a detected marker (always reported next to agreement).
+- Match among detected markers = right / (right + wrong); right = detected gender equals the gender of the ADDRESSEE (gold).
+- Copy rate (hard sentences, where addressee and speaker differ in gender): share of all outputs whose detected marker equals the speaker's gender.
+
+## Gold standard
+Addressee gender, from the annotation of the referent of each gendered marker in the professional Syrian reference (addressee female/male, speaker, third person, unclear).
+Only sentences with addressee female/male are scored. Files: `evaluation/gold/` (consensus labels only: `ID,referent`).
+
+The earlier rules (substring matching for MSA and "mixed -> None") were used in a previous version of the paper and are not used any more.

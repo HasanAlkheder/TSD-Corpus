@@ -1,0 +1,4 @@
+model,mm_cov,mm_match,mm_copy,s_copy,sm_copy,sm_match,mm_full_cov,mm_full_match,mm_full_copy,mm_easy_match,sm_easy_match
+gpt4o,37.9,56.0,16.7,16.7,40.2,24.3,37.9,56.0,16.7,71.1,95.0
+deepseek,31.8,40.5,18.9,12.9,46.2,9.0,31.8,40.5,18.9,71.1,96.0
+gemini,25.8,44.1,14.4,12.1,37.1,27.9,30.3,45.0,16.7,87.0,95.7
