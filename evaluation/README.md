@@ -27,6 +27,8 @@ python3 cluster_stats.py block10        # also: block20, character
 python3 sens_scorer.py; python3 sens_unamb.py; python3 mixture.py; python3 mixed_check.py
 python3 repeats_tab.py                  # repeat runs and minimal-prompt control
 python3 direction_split.py              # copy rate by direction (speaker male / speaker female) -> direction_split.csv
+python3 stage1_baselines.py             # stage-1 accuracy and two baselines without a model -> stage1_baselines.csv
+python3 chrf_gold.py                    # chrF++ on the 267 gold sentences -> chrf_gold.csv
 python3 analyze_isolate.py              # isolation experiment
 python3 analyze_confirm.py --repo ../.. --gold ../gold/gold_confirmation_89.csv --res ../outputs/confirmation/syr \
     --ref-gold ../gold/gold_original_234.csv ../gold/gold_extension_85.csv --ref-res ../outputs/main_syr ../outputs/extension_syr --out confirm_out
@@ -35,7 +37,7 @@ Scripts write their tables into the current directory; the copies in `results/` 
 
 ## Notes on the raw outputs
 - The outputs are machine-generated, not human-authored, and are not endorsed by the model providers. They remain subject to the terms of the respective providers (OpenAI, Google, Moonshot AI, DeepSeek, Groq/ALLaM, accessed directly or through OpenRouter, as recorded in `run_manifest.json`). They are provided for research inspection and reproducibility, for non-commercial use consistent with the license of the corpus subset (CC BY-NC 4.0).
-- Each row records the model identifier returned by the provider, the finish reason and a UTC timestamp. Provider aliases may point to different snapshots over time; see the paper (run history) for the runs that were replaced or withdrawn.
+- Each row records the model name, the output and a UTC timestamp (`ts`). Most rows also record the model identifier returned by the provider (`model_returned`) and the finish reason (`finish`); the 7,318 rows of the two-stage method (those with an `inferred` field) do not. Provider aliases may point to different snapshots over time; see the paper (run history) for the runs that were replaced or withdrawn.
 - Kimi K2 has no row for a few sentences (no usable output was obtained): on the Syrian track 2 sentences under S, 1 under SM and 1 under SMA; on the MSA track 3 under S, 1 under SM and 5 under SMA. All scripts use the outputs that exist, so rates for these cells are computed over fewer than 182 sentences.
 
 ## Re-running the models

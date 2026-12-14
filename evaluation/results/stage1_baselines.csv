@@ -1,0 +1,27 @@
+method,subset,n,correct,answered,acc,answered_share,acc_given_answered
+always opposite,all,267,132,267,49.4,100.0,49.4
+always opposite,hard,132,132,132,100.0,100.0,100.0
+always opposite,easy,135,0,135,0.0,100.0,0.0
+previous other speaker,all,267,170,252,63.7,94.4,67.5
+previous other speaker,hard,132,86,125,65.2,94.7,68.8
+previous other speaker,easy,135,84,127,62.2,94.1,66.1
+gpt4o,all,267,180,220,67.4,82.4,81.8
+gpt4o,hard,132,105,116,79.5,87.9,90.5
+gpt4o,easy,135,75,104,55.6,77.0,72.1
+kimi,all,267,206,264,77.2,98.9,78.0
+kimi,hard,132,116,130,87.9,98.5,89.2
+kimi,easy,135,90,134,66.7,99.3,67.2
+deepseek,all,267,210,261,78.7,97.8,80.5
+deepseek,hard,132,112,130,84.8,98.5,86.2
+deepseek,easy,135,98,131,72.6,97.0,74.8
+gemini,all,267,197,246,73.8,92.1,80.1
+gemini,hard,132,106,122,80.3,92.4,86.9
+gemini,easy,135,91,124,67.4,91.9,73.4
+allam,all,267,155,235,58.1,88.0,66.0
+allam,hard,132,96,121,72.7,91.7,79.3
+allam,easy,135,59,114,43.7,84.4,51.8
+four-model mean,all,267,,,74.3,,
+four-model mean,hard,132,,,83.1,,
+four-model mean,easy,135,,,65.6,,
+four-model pool: Female/Male answers opposite to speaker,all,991,578,,58.3,,
+share of sentences whose addressee is opposite to speaker (hard),all,267,132,,49.4,,

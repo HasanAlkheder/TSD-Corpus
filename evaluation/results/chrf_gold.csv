@@ -1,0 +1,36 @@
+cond,model,n,chrf_pp
+S,gpt4o,267,22.66
+S,kimi,265,19.51
+S,deepseek,267,21.0
+S,gemini,267,22.34
+S,four-model mean,,21.38
+SM,gpt4o,267,23.45
+SM,kimi,266,19.45
+SM,deepseek,267,21.47
+SM,gemini,267,22.68
+SM,four-model mean,,21.76
+SMN,gpt4o,267,22.89
+SMN,kimi,267,19.8
+SMN,deepseek,267,21.81
+SMN,gemini,267,23.62
+SMN,four-model mean,,22.03
+SMC,gpt4o,267,23.88
+SMC,kimi,267,20.1
+SMC,deepseek,267,21.92
+SMC,gemini,267,23.79
+SMC,four-model mean,,22.42
+SMCN,gpt4o,267,23.35
+SMCN,kimi,267,20.17
+SMCN,deepseek,267,22.32
+SMCN,gemini,267,23.46
+SMCN,four-model mean,,22.33
+SMI,gpt4o,267,23.82
+SMI,kimi,267,20.42
+SMI,deepseek,267,22.17
+SMI,gemini,267,23.25
+SMI,four-model mean,,22.41
+SMA,gpt4o,267,24.77
+SMA,kimi,266,21.24
+SMA,deepseek,267,22.57
+SMA,gemini,267,23.56
+SMA,four-model mean,,23.03
